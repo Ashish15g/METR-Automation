@@ -1,0 +1,17 @@
+{
+  "repository": "DocManager-DeDup-Testing",
+  "branch": "Migaret-dita-adi",
+  "folderPath": ["OtoSense Installation Guide", "output"],
+  "folder": "output",
+  "mapFile": "otosense_installation_guide.ditamap",
+  "loginValidation": {
+    "invalidEmails": [
+      { "value": "invalid-email", "case": "missing at sign" },
+      { "value": "qa@", "case": "missing domain" }
+    ]
+  },
+  "accessControl": {
+    "roles": [],
+    "note": "Populate only from an approved role-permission matrix and dedicated QA accounts."
+  }
+}

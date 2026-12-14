@@ -1,0 +1,3106 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "D:\\METR-Automation\\METR-Automation\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--headed"
+    ],
+    "configFile": "D:\\METR-Automation\\METR-Automation\\playwright.config.ts",
+    "rootDir": "D:/METR-Automation/METR-Automation/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "D:/METR-Automation/METR-Automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "setup",
+        "name": "setup",
+        "testDir": "D:/METR-Automation/METR-Automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/setup/auth.setup.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/METR-Automation/METR-Automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-public",
+        "name": "chromium-public",
+        "testDir": "D:/METR-Automation/METR-Automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/security/input-validation.spec.ts",
+          "**/smoke/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/METR-Automation/METR-Automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-authenticated",
+        "name": "chromium-authenticated",
+        "testDir": "D:/METR-Automation/METR-Automation/tests",
+        "testIgnore": [
+          "**/security/input-validation.spec.ts"
+        ],
+        "testMatch": [
+          "**/{DocMigration,DocManager,integration,security}/**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "D:/METR-Automation/METR-Automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-logout",
+        "name": "chromium-logout",
+        "testDir": "D:/METR-Automation/METR-Automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/security/access-control.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\METR-Automation\\METR-Automation\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "setup",
+        "testDir": "D:\\METR-Automation\\METR-Automation\\tests",
+        "snapshotDir": "D:\\METR-Automation\\METR-Automation\\tests",
+        "testIgnore": [],
+        "testMatch": "**/setup/auth.setup.ts",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://dev.metr-phase2.met-r.io",
+          "screenshot": "off",
+          "trace": "off",
+          "video": "off",
+          "actionTimeout": 10000,
+          "navigationTimeout": 20000,
+          "locale": "en-US",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "headless": false
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "setup"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\METR-Automation\\METR-Automation\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "chromium-public",
+        "testDir": "D:\\METR-Automation\\METR-Automation\\tests",
+        "snapshotDir": "D:\\METR-Automation\\METR-Automation\\tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/security/input-validation.spec.ts",
+          "**/smoke/**/*.spec.ts"
+        ],
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://dev.metr-phase2.met-r.io",
+          "screenshot": "off",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "actionTimeout": 10000,
+          "navigationTimeout": 20000,
+          "locale": "en-US",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "headless": false
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium-public"
+      },
+      {
+        "grep": {},
+        "grepInvert": {},
+        "outputDir": "D:\\METR-Automation\\METR-Automation\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "chromium-authenticated",
+        "testDir": "D:\\METR-Automation\\METR-Automation\\tests",
+        "snapshotDir": "D:\\METR-Automation\\METR-Automation\\tests",
+        "testIgnore": [
+          "**/security/input-validation.spec.ts"
+        ],
+        "testMatch": [
+          "**/{DocMigration,DocManager,integration,security}/**/*.spec.ts"
+        ],
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://dev.metr-phase2.met-r.io",
+          "screenshot": "off",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "actionTimeout": 10000,
+          "navigationTimeout": 20000,
+          "locale": "en-US",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "storageState": "D:\\METR-Automation\\METR-Automation\\playwright\\.auth\\qa-user.json",
+          "headless": false
+        },
+        "dependencies": [
+          "setup"
+        ],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium-authenticated"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "D:\\METR-Automation\\METR-Automation\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "chromium-logout",
+        "testDir": "D:\\METR-Automation\\METR-Automation\\tests",
+        "snapshotDir": "D:\\METR-Automation\\METR-Automation\\tests",
+        "testIgnore": [],
+        "testMatch": "**/security/access-control.spec.ts",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://dev.metr-phase2.met-r.io",
+          "screenshot": "off",
+          "trace": "retain-on-failure",
+          "video": "retain-on-failure",
+          "actionTimeout": 10000,
+          "navigationTimeout": 20000,
+          "locale": "en-US",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.8195.19 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "storageState": "D:\\METR-Automation\\METR-Automation\\playwright\\.auth\\qa-user.json",
+          "headless": false
+        },
+        "dependencies": [
+          "chromium-authenticated"
+        ],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "chromium-logout"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "reports/playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/results.json"
+        }
+      ],
+      [
+        "D:\\METR-Automation\\METR-Automation\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
+        {
+          "resultsDir": "allure-results",
+          "detail": true,
+          "reportMatchers": true,
+          "suiteTitle": true,
+          "links": {},
+          "environmentInfo": {
+            "application": "MET-R",
+            "application_environment": "development",
+            "base_url": "https://dev.metr-phase2.met-r.io",
+            "framework": "Playwright Test",
+            "language": "TypeScript",
+            "playwright_version": "1.66.0",
+            "allure_playwright_version": "3.16.0",
+            "allure_cli_version": "2.46.2",
+            "node_version": "v24.20.0",
+            "operating_system": "win32 10.0.26300",
+            "architecture": "x64",
+            "browser": "Chromium (project default)",
+            "execution_started_at": "2026-12-14T10:09:39.847Z"
+          },
+          "categories": [
+            {
+              "name": "Environment and network failure",
+              "description": "Network access, DNS, connection, or service availability failure. Verify the environment before classifying as an application defect.",
+              "messageRegex": "ERR_NETWORK_ACCESS_DENIED|net::ERR_|ECONNREFUSED|ENOTFOUND|ETIMEDOUT|ERR_CONNECTION",
+              "matchedStatuses": [
+                "broken",
+                "failed"
+              ]
+            },
+            {
+              "name": "Authentication or authorization failure — triage",
+              "description": "Authentication/session or authorization failure. Verify test state and the approved permission matrix.",
+              "messageRegex": "401|403|unauthenticated|session (expired|invalid)|not authorized",
+              "matchedStatuses": [
+                "broken",
+                "failed"
+              ]
+            },
+            {
+              "name": "API failure — triage",
+              "description": "An API request or response failed. Confirm the endpoint contract and environment before defect classification.",
+              "messageRegex": "(API|request|response).*(4[0-9]{2}|5[0-9]{2})|status.*(4[0-9]{2}|5[0-9]{2})",
+              "matchedStatuses": [
+                "broken",
+                "failed"
+              ]
+            },
+            {
+              "name": "Automation script failure — triage",
+              "description": "An automation runtime or script error is a candidate automation defect and requires manual confirmation.",
+              "messageRegex": "TypeError|ReferenceError|SyntaxError|Cannot find module|Cannot read propert",
+              "matchedStatuses": [
+                "broken",
+                "failed"
+              ]
+            },
+            {
+              "name": "Locator failure — automation triage",
+              "description": "A locator was not found or matched ambiguously. Review current UI discovery and locator quality.",
+              "messageRegex": "strict mode violation|resolved to .* elements|no element matches|locator.*(not found|resolved)",
+              "matchedStatuses": [
+                "broken",
+                "failed"
+              ]
+            },
+            {
+              "name": "Timeout — triage",
+              "description": "A Playwright operation or assertion timed out. Determine whether the cause is application, environment, or automation.",
+              "messageRegex": "Timeout .* exceeded|timed out|TimeoutError",
+              "matchedStatuses": [
+                "broken",
+                "failed"
+              ]
+            },
+            {
+              "name": "Security control failure — triage",
+              "description": "A security-control assertion failed. Verify with the approved role matrix and dedicated QA accounts before confirming a finding.",
+              "messageRegex": "(role|permission|tenant|authorization|access control).*(expected|received|denied|allowed|visible|hidden)",
+              "matchedStatuses": [
+                "broken",
+                "failed"
+              ]
+            },
+            {
+              "name": "Data validation failure — triage",
+              "description": "A data count, mapping, or expected/actual assertion failed. Reconcile against the approved source data before classifying.",
+              "messageRegex": "count mismatch|expected.*actual|data mismatch|mapping mismatch|content integrity",
+              "matchedStatuses": [
+                "broken",
+                "failed"
+              ]
+            },
+            {
+              "name": "DOCX conversion failure — triage",
+              "description": "A DOCX conversion assertion failed. Confirm the supported conversion rule and controlled fixture before classifying.",
+              "messageRegex": "conversion|DOCX|DITA",
+              "matchedStatuses": [
+                "broken",
+                "failed"
+              ]
+            },
+            {
+              "name": "XML validation failure — triage",
+              "description": "An XML well-formedness or DITA validation assertion failed. Confirm the expected DITA version and schema/DTD.",
+              "messageRegex": "XML|well-formed|DOCTYPE|DTD|schema validation",
+              "matchedStatuses": [
+                "broken",
+                "failed"
+              ]
+            },
+            {
+              "name": "Assertion failure — triage required",
+              "description": "An assertion failed. A failure is not a verified application defect until reproduced and reviewed.",
+              "matchedStatuses": [
+                "failed"
+              ]
+            },
+            {
+              "name": "Unclassified failure — triage required",
+              "description": "The failure does not match a specific category and requires manual triage.",
+              "matchedStatuses": [
+                "broken",
+                "failed"
+              ]
+            }
+          ]
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "setup\\auth.setup.ts",
+      "file": "setup/auth.setup.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "AUTH-001 authenticate the dedicated QA account and save local storage state",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "setup",
+              "projectName": "setup",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9959,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Authenticate the configured QA account and persist local storage state",
+                      "duration": 8034
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:09:41.268Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJBdXRoZW50aWNhdGlvbiBzZXR1cCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJBVVRILTAwMSJ9fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJjcml0aWNhbCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IkFVVEgtMDAxIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoiYXV0aGVudGljYXRpb24ifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6InNldHVwIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEEgdmFsaWQgbG9jYWwgc2Vzc2lvbiBleGlzdHMgb3IgQVVUSF9BVVRPX0xPR0lOPXRydWUgYW5kIGRlZGljYXRlZCBRQSBTU08gY3JlZGVudGlhbHMgYXJlIGNvbmZpZ3VyZWQuXG5cbioqVGVzdDoqKiBBdXRoZW50aWNhdGUgdGhlIGNvbmZpZ3VyZWQgZGVkaWNhdGVkIFFBIGFjY291bnQgYW5kIHNhdmUgbG9jYWwgUGxheXdyaWdodCBzdG9yYWdlIHN0YXRlLlxuXG4qKkV4cGVjdGVkIHJlc3VsdDoqKiBUaGUgYXV0aGVudGljYXRlZCBhcHBsaWNhdGlvbiBpcyByZWFjaGVkIGFuZCBzdG9yYWdlIHN0YXRlIGlzIHNhdmVkIGxvY2FsbHkuIn19"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e717b06d8d484d1cd946-c34a57519cdbfb2e768f",
+          "file": "setup/auth.setup.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "security\\input-validation.spec.ts",
+      "file": "security/input-validation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login input validation",
+          "file": "security/input-validation.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "AUTH-003 requires an email before continuing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-public",
+                  "projectName": "chromium-public",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 8467,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open the login page and verify the required email field",
+                          "duration": 2703
+                        },
+                        {
+                          "title": "Submit without email and verify browser validation",
+                          "duration": 221
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:41.223Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJMb2dpbiBpbnB1dCB2YWxpZGF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJBVVRILTAwMyJ9fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IkFVVEgtMDAzIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoibmVnYXRpdmUifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImlucHV0LXZhbGlkYXRpb24ifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6InNlY3VyaXR5In1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIFRoZSBsb2dpbiBwYWdlIGlzIGF2YWlsYWJsZS5cblxuKipUZXN0OioqIFN1Ym1pdCB0aGUgbG9naW4gZm9ybSB3aXRob3V0IGFuIGVtYWlsIHZhbHVlLlxuXG4qKkV4cGVjdGVkIHJlc3VsdDoqKiBUaGUgcmVxdWlyZWQgZW1haWwgY29udHJvbCBibG9ja3Mgc3VibWlzc2lvbi4ifX0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "47db039f5a80b2cb797a-3dc697e47ee404b5b883",
+              "file": "security/input-validation.spec.ts",
+              "line": 6,
+              "column": 3
+            },
+            {
+              "title": "AUTH-004 rejects malformed email (missing at sign)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-public",
+                  "projectName": "chromium-public",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 9644,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open login and enter the configured invalid test value",
+                          "duration": 2227
+                        },
+                        {
+                          "title": "Verify the browser rejects the invalid email format",
+                          "duration": 2123
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:41.188Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJMb2dpbiBpbnB1dCB2YWxpZGF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJBVVRILTAwNCJ9fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IkFVVEgtMDA0In1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoibmVnYXRpdmUifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImlucHV0LXZhbGlkYXRpb24ifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6InNlY3VyaXR5In1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIFRoZSBsb2dpbiBwYWdlIGlzIGF2YWlsYWJsZS5cblxuKipUZXN0OioqIFJlamVjdCBhbiBlbWFpbCB2YWx1ZSB3aXRob3V0IGFuIGF0IHNpZ24uXG5cbioqRXhwZWN0ZWQgcmVzdWx0OioqIEJyb3dzZXIgZW1haWwgdmFsaWRhdGlvbiBtYXJrcyB0aGUgdmFsdWUgaW52YWxpZCBhbmQgdGhlIHJvdXRlIHJlbWFpbnMgb24gbG9naW4uIn19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InBhcmFtZXRlcnMiOlt7Im5hbWUiOiJJbnZhbGlkIGVtYWlsIGNhc2UiLCJ2YWx1ZSI6Im1pc3NpbmcgYXQgc2lnbiJ9XX19"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "47db039f5a80b2cb797a-4089ec4eccdbba4472df",
+              "file": "security/input-validation.spec.ts",
+              "line": 21,
+              "column": 5
+            },
+            {
+              "title": "AUTH-005 rejects malformed email (missing domain)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-public",
+                  "projectName": "chromium-public",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 7554,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open login and enter the configured invalid test value",
+                          "duration": 1125
+                        },
+                        {
+                          "title": "Verify the browser rejects the invalid email format",
+                          "duration": 608
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:41.224Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJMb2dpbiBpbnB1dCB2YWxpZGF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJBVVRILTAwNSJ9fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IkFVVEgtMDA1In1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoibmVnYXRpdmUifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImlucHV0LXZhbGlkYXRpb24ifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6InNlY3VyaXR5In1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIFRoZSBsb2dpbiBwYWdlIGlzIGF2YWlsYWJsZS5cblxuKipUZXN0OioqIFJlamVjdCBhbiBlbWFpbCB2YWx1ZSB3aXRob3V0IGEgZG9tYWluLlxuXG4qKkV4cGVjdGVkIHJlc3VsdDoqKiBCcm93c2VyIGVtYWlsIHZhbGlkYXRpb24gbWFya3MgdGhlIHZhbHVlIGludmFsaWQgYW5kIHRoZSByb3V0ZSByZW1haW5zIG9uIGxvZ2luLiJ9fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InBhcmFtZXRlcnMiOlt7Im5hbWUiOiJJbnZhbGlkIGVtYWlsIGNhc2UiLCJ2YWx1ZSI6Im1pc3NpbmcgZG9tYWluIn1dfX0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "47db039f5a80b2cb797a-7e6b136a7c2b832d2b07",
+              "file": "security/input-validation.spec.ts",
+              "line": 21,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "smoke\\smoke.spec.ts",
+      "file": "smoke/smoke.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "SMK-001 document manager entry opens the Met-R login page",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-public",
+              "projectName": "chromium-public",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 2092,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Navigate to protected DocManager while signed out",
+                      "duration": 974
+                    },
+                    {
+                      "title": "Verify the observed login page and controls",
+                      "duration": 375
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:09:51.407Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJBdXRoZW50aWNhdGlvbiJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJTTUstMDAxIn19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlNNSy0wMDEifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoic21va2UifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImZ1bmN0aW9uYWwifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIFRoZSBNRVQtUiBkZXZlbG9wbWVudCBVUkwgaXMgY29uZmlndXJlZC5cblxuKipUZXN0OioqIE9wZW4gdGhlIHByb3RlY3RlZCBEb2NNYW5hZ2VyIGVudHJ5IHdoaWxlIHNpZ25lZCBvdXQgYW5kIHZlcmlmeSB0aGF0IHRoZSBhcHBsaWNhdGlvbiBwcmVzZW50cyBpdHMgbG9naW4gcGFnZS5cblxuKipFeHBlY3RlZCByZXN1bHQ6KiogVGhlIGxvZ2luIHJvdXRlIGFuZCBpdHMgb2JzZXJ2ZWQgc2lnbi1pbiBjb250cm9scyBhcmUgdmlzaWJsZS4ifX0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f2f9e57ccde56fbee371-79edfb25af8d256bb867",
+          "file": "smoke/smoke.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "DocManager\\duplicates.spec.ts",
+      "file": "DocManager/duplicates.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Duplicates views",
+          "file": "DocManager/duplicates.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "DUP-001 opens duplicate image groups",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-authenticated",
+                  "projectName": "chromium-authenticated",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9930,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open the configured branch and Duplicate Images section",
+                          "duration": 2719
+                        },
+                        {
+                          "title": "Verify the Duplicate Images section",
+                          "duration": 204
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:55.982Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJEdXBsaWNhdGVzIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJEVVAtMDAxIn19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IkRVUC0wMDEifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoic21va2UifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImZ1bmN0aW9uYWwifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImRhdGEtdmFsaWRhdGlvbiJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgc2Vzc2lvbiBhbmQgY29uZmlndXJlZCByZXBvc2l0b3J5L2JyYW5jaCBhcmUgYXZhaWxhYmxlLlxuXG4qKlRlc3Q6KiogT3BlbiB0aGUgb2JzZXJ2ZWQgZHVwbGljYXRlIGltYWdlIGdyb3VwcyBzZWN0aW9uLlxuXG4qKkV4cGVjdGVkIHJlc3VsdDoqKiBUaGUgRHVwbGljYXRlIEltYWdlcyBzZWN0aW9uIGlzIHZpc2libGUuIn19"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dc4d31a7bf0e122345c2-7723df53ff8074818b1b",
+              "file": "DocManager/duplicates.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "DUP-002 opens duplicate topic groups",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-authenticated",
+                  "projectName": "chromium-authenticated",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 11821,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open the configured branch and Duplicate Topics section",
+                          "duration": 1026
+                        },
+                        {
+                          "title": "Verify the Duplicate Topics section",
+                          "duration": 1192
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:09:56.066Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJEdXBsaWNhdGVzIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJEVVAtMDAyIn19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IkRVUC0wMDIifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoiZnVuY3Rpb25hbCJ9LHsibmFtZSI6InRhZyIsInZhbHVlIjoiZGF0YS12YWxpZGF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgc2Vzc2lvbiBhbmQgY29uZmlndXJlZCByZXBvc2l0b3J5L2JyYW5jaCBhcmUgYXZhaWxhYmxlLlxuXG4qKlRlc3Q6KiogT3BlbiB0aGUgb2JzZXJ2ZWQgZHVwbGljYXRlIHRvcGljIGdyb3VwcyBzZWN0aW9uLlxuXG4qKkV4cGVjdGVkIHJlc3VsdDoqKiBUaGUgRHVwbGljYXRlIFRvcGljcyBzZWN0aW9uIGlzIHZpc2libGUuIn19"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dc4d31a7bf0e122345c2-713bb83dd1deb62fcb68",
+              "file": "DocManager/duplicates.spec.ts",
+              "line": 15,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DocManager\\issues.spec.ts",
+      "file": "DocManager/issues.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "ISS-001 opens the Issues view",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-authenticated",
+              "projectName": "chromium-authenticated",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 11680,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Open the configured test branch and Issues view",
+                      "duration": 2014
+                    },
+                    {
+                      "title": "Verify the Issues heading",
+                      "duration": 201
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:09:56.034Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJJc3N1ZXMifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJJU1MtMDAxIn19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IklTUy0wMDEifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoic21va2UifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImZ1bmN0aW9uYWwifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImRhdGEtdmFsaWRhdGlvbiJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgc2Vzc2lvbiBhbmQgY29uZmlndXJlZCByZXBvc2l0b3J5L2JyYW5jaCBhcmUgYXZhaWxhYmxlLlxuXG4qKlRlc3Q6KiogT3BlbiB0aGUgSXNzdWVzIHZpZXcgZm9yIHRoZSBjb25maWd1cmVkIHJlcG9zaXRvcnkgYW5kIGJyYW5jaC5cblxuKipFeHBlY3RlZCByZXN1bHQ6KiogVGhlIElzc3VlcyB2aWV3IGhlYWRpbmcgaXMgdmlzaWJsZS4ifX0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d5a31e1cb6cedd6e62ff-5432243216377f82df3d",
+          "file": "DocManager/issues.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "DocManager\\quality.spec.ts",
+      "file": "DocManager/quality.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "QLT-001 opens Quality findings",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-authenticated",
+              "projectName": "chromium-authenticated",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 9765,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Open the configured test branch and Quality view",
+                      "duration": 2430
+                    },
+                    {
+                      "title": "Verify the observed affected-topics section",
+                      "duration": 97
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:09:56.121Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJRdWFsaXR5In1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJRTFQtMDAxIn19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlFMVC0wMDEifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoic21va2UifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImZ1bmN0aW9uYWwifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImRhdGEtdmFsaWRhdGlvbiJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgc2Vzc2lvbiBhbmQgY29uZmlndXJlZCByZXBvc2l0b3J5L2JyYW5jaCBhcmUgYXZhaWxhYmxlLlxuXG4qKlRlc3Q6KiogT3BlbiB0aGUgUXVhbGl0eSBmaW5kaW5ncyB2aWV3IGZvciB0aGUgY29uZmlndXJlZCByZXBvc2l0b3J5IGFuZCBicmFuY2guXG5cbioqRXhwZWN0ZWQgcmVzdWx0OioqIFRoZSBRdWFsaXR5IGZpbmRpbmdzIHZpZXcgaXMgdmlzaWJsZS4ifX0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f4090537ae31b5cc5d1f-00852f27a3100ce79f53",
+          "file": "DocManager/quality.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "DocManager\\reuse.spec.ts",
+      "file": "DocManager/reuse.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "REU-001 opens the Reuse view",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-authenticated",
+              "projectName": "chromium-authenticated",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5608,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Open the configured test branch and Reuse view",
+                      "duration": 884
+                    },
+                    {
+                      "title": "Verify the Reuse heading",
+                      "duration": 102
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:10:07.038Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJSZXVzZSJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJSRVUtMDAxIn19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlJFVS0wMDEifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoic21va2UifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImZ1bmN0aW9uYWwifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImRhdGEtdmFsaWRhdGlvbiJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgc2Vzc2lvbiBhbmQgY29uZmlndXJlZCByZXBvc2l0b3J5L2JyYW5jaCBhcmUgYXZhaWxhYmxlLlxuXG4qKlRlc3Q6KiogT3BlbiB0aGUgUmV1c2UgdmlldyBhbmQgdmVyaWZ5IHRoZSByZXVzYWJsZS1ibG9jayBzdW1tYXJ5LlxuXG4qKkV4cGVjdGVkIHJlc3VsdDoqKiBUaGUgb2JzZXJ2ZWQgUmV1c2UgaGVhZGluZyBpcyB2aXNpYmxlLiJ9fQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fff49f34a7dcb9782682-601e7c58d2a8030600ff",
+          "file": "DocManager/reuse.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "DocManager\\topics.spec.ts",
+      "file": "DocManager/topics.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "TOP-001 opens the Topics view with its tree search control",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-authenticated",
+              "projectName": "chromium-authenticated",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 6848,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Open the configured test branch and Topics view",
+                      "duration": 518
+                    },
+                    {
+                      "title": "Verify the observed topic search control",
+                      "duration": 93
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:10:07.185Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJUb3BpY3MifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJUT1AtMDAxIn19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlRPUC0wMDEifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoic21va2UifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImZ1bmN0aW9uYWwifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgc2Vzc2lvbiBhbmQgY29uZmlndXJlZCByZXBvc2l0b3J5L2JyYW5jaCBhcmUgYXZhaWxhYmxlLlxuXG4qKlRlc3Q6KiogT3BlbiB0aGUgVG9waWNzIHZpZXcgYW5kIHZlcmlmeSBpdHMgb2JzZXJ2ZWQgc2VhcmNoIGNvbnRyb2wuXG5cbioqRXhwZWN0ZWQgcmVzdWx0OioqIFRoZSBUb3BpY3MgdmlldyBhbmQgdG9waWMvbWFwIHNlYXJjaCBjb250cm9sIGFyZSB2aXNpYmxlLiJ9fQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "4dfd52d576c035413283-291b522a581655bdf6db",
+          "file": "DocManager/topics.spec.ts",
+          "line": 4,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "DocManager\\tree.spec.ts",
+      "file": "DocManager/tree.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "DocManager tree",
+          "file": "DocManager/tree.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TREE-001 opens a selected DITA map and exposes its read-only controls",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-authenticated",
+                  "projectName": "chromium-authenticated",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 7330,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open configured branch and select the DITA map",
+                          "duration": 1422
+                        },
+                        {
+                          "title": "Verify selected map details and available controls",
+                          "duration": 261
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:10:09.275Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJUcmVlIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJUUkVFLTAwMSJ9fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMCJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlRSRUUtMDAxIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoiZnVuY3Rpb25hbCJ9LHsibmFtZSI6InRhZyIsInZhbHVlIjoiZGF0YS12YWxpZGF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgc2Vzc2lvbiBhbmQgY29uZmlndXJlZCB0ZXN0IHJlcG9zaXRvcnkvYnJhbmNoIGFyZSBhdmFpbGFibGUuXG5cbioqVGVzdDoqKiBTZWxlY3QgdGhlIGNvbmZpZ3VyZWQgRElUQSBtYXAgYW5kIHZlcmlmeSBpdHMgb2JzZXJ2ZWQgZGV0YWlsIGNvbnRyb2xzLlxuXG4qKkV4cGVjdGVkIHJlc3VsdDoqKiBUaGUgc2VsZWN0ZWQgbWFwIGhlYWRpbmcsIGRvd25sb2FkIGNvbnRyb2wgYW5kIGVkaXRvciBjaG9vc2VyIGNvbnRyb2wgYXJlIHZpc2libGUuIn19"
+                        },
+                        {
+                          "name": "Selected Tree node",
+                          "contentType": "application/json",
+                          "body": "ewogICJyZXBvc2l0b3J5IjogIkRvY01hbmFnZXItRGVEdXAtVGVzdGluZyIsCiAgImJyYW5jaCI6ICJNaWdhcmV0LWRpdGEtYWRpIiwKICAiZm9sZGVyUGF0aCI6IFsKICAgICJPdG9TZW5zZSBJbnN0YWxsYXRpb24gR3VpZGUiLAogICAgIm91dHB1dCIKICBdLAogICJzZWxlY3RlZE1hcCI6ICJvdG9zZW5zZV9pbnN0YWxsYXRpb25fZ3VpZGUuZGl0YW1hcCIKfQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e0a772d8e25079dfef0-69550ac03a490c9dabf8",
+              "file": "DocManager/tree.spec.ts",
+              "line": 8,
+              "column": 3
+            },
+            {
+              "title": "TREE-002 opens and cancels the editor chooser without changing the file",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-authenticated",
+                  "projectName": "chromium-authenticated",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 9823,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open configured branch, select map, and open editor chooser",
+                          "duration": 2224
+                        },
+                        {
+                          "title": "Verify chooser options and cancel without editing",
+                          "duration": 389
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:10:10.777Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJUcmVlIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJUUkVFLTAwMiJ9fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlRSRUUtMDAyIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoiZnVuY3Rpb25hbCJ9LHsibmFtZSI6InRhZyIsInZhbHVlIjoiZWRnZS1jYXNlIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgc2Vzc2lvbiBhbmQgY29uZmlndXJlZCBtYXAgYXJlIGF2YWlsYWJsZS5cblxuKipUZXN0OioqIE9wZW4gYW5kIGNhbmNlbCB0aGUgb2JzZXJ2ZWQgZWRpdG9yIGNob29zZXIgd2l0aG91dCBlZGl0aW5nIHRoZSBtYXAuXG5cbioqRXhwZWN0ZWQgcmVzdWx0OioqIFRoZSBlZGl0b3IgY2hvb3NlciBhcHBlYXJzIGFuZCBjbG9zZXMgb24gQ2FuY2VsIHdpdGhvdXQgY2hhbmdpbmcgdGhlIGZpbGUuIn19"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e0a772d8e25079dfef0-70c18644616779a5c765",
+              "file": "DocManager/tree.spec.ts",
+              "line": 27,
+              "column": 3
+            },
+            {
+              "title": "TREE-003 downloads the selected DITA map",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-authenticated",
+                  "projectName": "chromium-authenticated",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8127,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open configured branch and select the DITA map",
+                          "duration": 1396
+                        },
+                        {
+                          "title": "Download the map and verify the suggested filename",
+                          "duration": 256
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:10:13.737Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJUcmVlIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJUUkVFLTAwMyJ9fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlRSRUUtMDAzIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoiZnVuY3Rpb25hbCJ9LHsibmFtZSI6InRhZyIsInZhbHVlIjoiZGF0YS12YWxpZGF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgc2Vzc2lvbiBhbmQgY29uZmlndXJlZCBtYXAgYXJlIGF2YWlsYWJsZS5cblxuKipUZXN0OioqIERvd25sb2FkIHRoZSBzZWxlY3RlZCBESVRBIG1hcCBhbmQgdmVyaWZ5IGl0cyBzdWdnZXN0ZWQgZmlsZW5hbWUuXG5cbioqRXhwZWN0ZWQgcmVzdWx0OioqIEEgZG93bmxvYWQgaXMgZW1pdHRlZCB3aXRoIHRoZSBjb25maWd1cmVkIG1hcCBmaWxlbmFtZS4ifX0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e0a772d8e25079dfef0-41b54aef50739e607168",
+              "file": "DocManager/tree.spec.ts",
+              "line": 44,
+              "column": 3
+            },
+            {
+              "title": "TREE-004 expands and collapses a repository folder",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-authenticated",
+                  "projectName": "chromium-authenticated",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 6653,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Expand the configured repository path",
+                          "duration": 1119
+                        },
+                        {
+                          "title": "Verify the file appears, then collapse its folder",
+                          "duration": 396
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:10:15.490Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJUcmVlIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJUUkVFLTAwNCJ9fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlRSRUUtMDA0In1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoiZnVuY3Rpb25hbCJ9LHsibmFtZSI6InRhZyIsInZhbHVlIjoiZWRnZS1jYXNlIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgc2Vzc2lvbiBhbmQgY29uZmlndXJlZCByZXBvc2l0b3J5L2JyYW5jaCBhcmUgYXZhaWxhYmxlLlxuXG4qKlRlc3Q6KiogRXhwYW5kIGFuZCBjb2xsYXBzZSB0aGUgY29uZmlndXJlZCByZXBvc2l0b3J5IGZvbGRlci5cblxuKipFeHBlY3RlZCByZXN1bHQ6KiogVGhlIGNvbmZpZ3VyZWQgZmlsZSBpcyB2aXNpYmxlIHdoZW4gZXhwYW5kZWQgYW5kIGFic2VudCBmcm9tIHRoZSB0cmVlIHdoZW4gY29sbGFwc2VkLiJ9fQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e0a772d8e25079dfef0-eaa3d2b0a7033a377baf",
+              "file": "DocManager/tree.spec.ts",
+              "line": 58,
+              "column": 3
+            },
+            {
+              "title": "TREE-011 returns the authenticated user session from the observed API",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-authenticated",
+                  "projectName": "chromium-authenticated",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 2969,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open configured branch and request the observed session API",
+                          "duration": 373
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:10:19.255Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJUcmVlIEFQSSJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJUUkVFLTAxMSJ9fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlRSRUUtMDExIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoiYXBpIn0seyJuYW1lIjoidGFnIiwidmFsdWUiOiJzZWN1cml0eSJ9LHsibmFtZSI6InRhZyIsInZhbHVlIjoiYXV0aGVudGljYXRpb24ifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgc2Vzc2lvbiBhbmQgQVBJX0JBU0VfVVJMIGFyZSBjb25maWd1cmVkLlxuXG4qKlRlc3Q6KiogUmVxdWVzdCB0aGUgYXV0aGVudGljYXRlZCBzZXNzaW9uIGZyb20gdGhlIG9ic2VydmVkIEFQSS5cblxuKipFeHBlY3RlZCByZXN1bHQ6KiogVGhlIHNlc3Npb24gZW5kcG9pbnQgcmV0dXJucyBIVFRQIDIwMC4ifX0="
+                        },
+                        {
+                          "name": "Sanitized API exchange summary",
+                          "contentType": "application/json",
+                          "body": "ewogICJtZXRob2QiOiAiR0VUIiwKICAidXJsIjogImh0dHBzOi8vZGV2Lm1ldHItcGhhc2UyLm1ldC1yLmlvL2FwaS1nYXRld2F5L2FwaS92MS9tZSIsCiAgInN0YXR1cyI6IDIwMCwKICAicmVzcG9uc2VTdW1tYXJ5IjogewogICAgInN0YXR1c1RleHQiOiAiT0siCiAgfQp9"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e0a772d8e25079dfef0-9e78261dd66985a67e73",
+              "file": "DocManager/tree.spec.ts",
+              "line": 71,
+              "column": 3
+            },
+            {
+              "title": "TREE-012 returns repositories from the observed API",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium-authenticated",
+                  "projectName": "chromium-authenticated",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7826,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "steps": [
+                        {
+                          "title": "Open configured branch and request the repository list API",
+                          "duration": 506
+                        }
+                      ],
+                      "startTime": "2026-12-14T10:10:21.126Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJUcmVlIEFQSSJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJUUkVFLTAxMiJ9fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlRSRUUtMDEyIn1dfX0="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoiYXBpIn0seyJuYW1lIjoidGFnIiwidmFsdWUiOiJkYXRhLXZhbGlkYXRpb24ifV19fQ=="
+                        },
+                        {
+                          "name": "Allure Metadata (metadata)",
+                          "contentType": "application/vnd.allure.message+json",
+                          "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgc2Vzc2lvbiBhbmQgQVBJX0JBU0VfVVJMIGFyZSBjb25maWd1cmVkLlxuXG4qKlRlc3Q6KiogUmVxdWVzdCB0aGUgcmVwb3NpdG9yeSBsaXN0IGZyb20gdGhlIG9ic2VydmVkIEFQSS5cblxuKipFeHBlY3RlZCByZXN1bHQ6KiogVGhlIHJlcG9zaXRvcnkgbGlzdCBlbmRwb2ludCByZXR1cm5zIEhUVFAgMjAwLiJ9fQ=="
+                        },
+                        {
+                          "name": "Sanitized API exchange summary",
+                          "contentType": "application/json",
+                          "body": "ewogICJtZXRob2QiOiAiR0VUIiwKICAidXJsIjogImh0dHBzOi8vZGV2Lm1ldHItcGhhc2UyLm1ldC1yLmlvL2FwaS1nYXRld2F5L2FwaS92MS9kb2NtYW5hZ2VyL3JlcG8vcmVwb3NpdG9yaWVzIiwKICAic3RhdHVzIjogMjAwLAogICJyZXNwb25zZVN1bW1hcnkiOiB7CiAgICAic3RhdHVzVGV4dCI6ICJPSyIKICB9Cn0="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "9e0a772d8e25079dfef0-687deea18839abb9556c",
+              "file": "DocManager/tree.spec.ts",
+              "line": 88,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DocMigration\\conversion-validation.spec.ts",
+      "file": "DocMigration/conversion-validation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "DMG-002 shows the observed DOCX to DITA conversion option",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-authenticated",
+              "projectName": "chromium-authenticated",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6826,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Open DocMigration",
+                      "duration": 596
+                    },
+                    {
+                      "title": "Verify the observed converter label",
+                      "duration": 344
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:10:22.978Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01pZ3JhdGlvbiJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJET0NYIHRvIERJVEEifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJETUctMDAyIn19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IkRNRy0wMDIifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoiZnVuY3Rpb25hbCJ9LHsibmFtZSI6InRhZyIsInZhbHVlIjoiY29udmVyc2lvbiJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgUUEgc2Vzc2lvbiBpcyBhdmFpbGFibGUuXG5cbioqVGVzdDoqKiBWZXJpZnkgdGhlIG9ic2VydmVkIERvY1gtRElUQSBjb252ZXJzaW9uIG9wdGlvbiBsYWJlbC5cblxuKipFeHBlY3RlZCByZXN1bHQ6KiogVGhlIGNvbnZlcnRlciBvcHRpb24gbWF0Y2hlcyB0aGUgbGFiZWwgb2JzZXJ2ZWQgaW4gdGhlIGFwcGxpY2F0aW9uLiJ9fQ=="
+                    },
+                    {
+                      "name": "Observed converter option",
+                      "contentType": "application/json",
+                      "body": "ewogICJsYWJlbCI6ICJEb2NYLURJVEEiCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "a180f33559327f3ece91-c91f18d0c46d874b9c9b",
+          "file": "DocMigration/conversion-validation.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "DocMigration\\docx-to-dita.spec.ts",
+      "file": "DocMigration/docx-to-dita.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "DMG-001 opens the observed DOCX to DITA migration view",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-authenticated",
+              "projectName": "chromium-authenticated",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5635,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Open DocMigration",
+                      "duration": 368
+                    },
+                    {
+                      "title": "Verify the migration heading and converter option",
+                      "duration": 294
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:10:23.336Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01pZ3JhdGlvbiJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJET0NYIHRvIERJVEEifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJETUctMDAxIn19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IkRNRy0wMDEifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoic21va2UifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImZ1bmN0aW9uYWwifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgUUEgc2Vzc2lvbiBpcyBhdmFpbGFibGUuXG5cbioqVGVzdDoqKiBPcGVuIHRoZSBvYnNlcnZlZCBET0NYIHRvIERJVEEgbWlncmF0aW9uIHBhZ2UuXG5cbioqRXhwZWN0ZWQgcmVzdWx0OioqIFRoZSBEb2NNaWdyYXRpb24gaGVhZGluZyBhbmQgb2JzZXJ2ZWQgRG9jWC1ESVRBIG9wdGlvbiBhcmUgdmlzaWJsZS4ifX0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "84482f970f406be90ece-2f80c0756802ce1c72ed",
+          "file": "DocMigration/docx-to-dita.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "DocMigration\\file-validation.spec.ts",
+      "file": "DocMigration/file-validation.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "DMG-014 exposes the observed DOCX-only single-file upload constraints",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-authenticated",
+              "projectName": "chromium-authenticated",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 6289,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Open the DOCX upload view",
+                      "duration": 650
+                    },
+                    {
+                      "title": "Verify the observed file type, size label, and single-file input",
+                      "duration": 363
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:10:23.403Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01pZ3JhdGlvbiJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJET0NYIHVwbG9hZCB2YWxpZGF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJETUctMDE0In19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IkRNRy0wMTQifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoiZnVuY3Rpb25hbCJ9LHsibmFtZSI6InRhZyIsInZhbHVlIjoiYm91bmRhcnkifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImZpbGUtdmFsaWRhdGlvbiJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgUUEgc2Vzc2lvbiBpcyBhdmFpbGFibGUuXG5cbioqVGVzdDoqKiBWZXJpZnkgdGhlIG9ic2VydmVkIERPQ1gtb25seSBzaW5nbGUtZmlsZSB1cGxvYWQgY29uc3RyYWludHMgYW5kIGRpc3BsYXllZCBzaXplIGxpbWl0LlxuXG4qKkV4cGVjdGVkIHJlc3VsdDoqKiBUaGUgZmlsZSBpbnB1dCBhZHZlcnRpc2VzIERPQ1ggTUlNRS9leHRlbnNpb24sIGRpc2FsbG93cyBtdWx0aXBsZSBzZWxlY3Rpb24sIGFuZCB0aGUgVUkgZGlzcGxheXMgdGhlIG9ic2VydmVkIDIgR0IgbGltaXQuIFRoaXMgZG9lcyBub3QgdmFsaWRhdGUgc2VydmVyLXNpZGUgZW5mb3JjZW1lbnQuIn19"
+                    },
+                    {
+                      "name": "Observed upload constraints",
+                      "contentType": "application/json",
+                      "body": "ewogICJhY2NlcHQiOiAiLmRvY3gsYXBwbGljYXRpb24vdm5kLm9wZW54bWxmb3JtYXRzLW9mZmljZWRvY3VtZW50LndvcmRwcm9jZXNzaW5nbWwuZG9jdW1lbnQiLAogICJtYXhTaXplTGFiZWwiOiAiMkdCIiwKICAic3VwcG9ydHNNdWx0aXBsZSI6IGZhbHNlCn0="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "8cc5c54dcb9894e9c60a-9e43aaf5f4cc2684979c",
+          "file": "DocMigration/file-validation.spec.ts",
+          "line": 5,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "integration\\migration-to-docmanager.spec.ts",
+      "file": "integration/migration-to-docmanager.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "INT-001 makes converted DITA output available in the configured DocManager repository",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Requires an approved dummy DOCX, observed conversion submission workflow, expected DITA output, and isolated repository location.",
+                  "location": {
+                    "file": "D:\\METR-Automation\\METR-Automation\\tests\\integration\\migration-to-docmanager.spec.ts",
+                    "line": 5,
+                    "column": 10
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "chromium-authenticated",
+              "projectName": "chromium-authenticated",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "skipped",
+                  "duration": 4415,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Check prerequisites for the isolated migration flow",
+                      "duration": 1,
+                      "error": {
+                        "message": "Error: Test is skipped: Requires an approved dummy DOCX, observed conversion submission workflow, expected DITA output, and isolated repository location.",
+                        "stack": "Error: Test is skipped: Requires an approved dummy DOCX, observed conversion submission workflow, expected DITA output, and isolated repository location.\n    at D:\\METR-Automation\\METR-Automation\\tests\\integration\\migration-to-docmanager.spec.ts:5:10\n    at D:\\METR-Automation\\METR-Automation\\tests\\integration\\migration-to-docmanager.spec.ts:4:3",
+                        "location": {
+                          "file": "D:\\METR-Automation\\METR-Automation\\tests\\integration\\migration-to-docmanager.spec.ts",
+                          "column": 10,
+                          "line": 5
+                        },
+                        "snippet": " \u001b[90m 3 |\u001b[39m test(\u001b[32m'INT-001 makes converted DITA output available in the configured DocManager repository'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 4 |\u001b[39m   \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Check prerequisites for the isolated migration flow'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 5 |\u001b[39m     test\u001b[33m.\u001b[39mskip(\n \u001b[90m   |\u001b[39m          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 6 |\u001b[39m       \u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 7 |\u001b[39m       \u001b[32m'Requires an approved dummy DOCX, observed conversion submission workflow, expected DITA output, and isolated repository location.'\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 8 |\u001b[39m     )\u001b[33m;\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:10:29.166Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Requires an approved dummy DOCX, observed conversion submission workflow, expected DITA output, and isolated repository location.",
+                      "location": {
+                        "file": "D:\\METR-Automation\\METR-Automation\\tests\\integration\\migration-to-docmanager.spec.ts",
+                        "line": 5,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkludGVncmF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJNaWdyYXRpb24gdG8gRG9jTWFuYWdlciJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJJTlQtMDAxIn19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJjcml0aWNhbCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IklOVC0wMDEifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoiaW50ZWdyYXRpb24ifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImRhdGEtdmFsaWRhdGlvbiJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGFwcHJvdmVkIERPQ1ggZml4dHVyZSwgb2JzZXJ2ZWQgY29udmVyc2lvbiB3b3JrZmxvdywgZXhwZWN0ZWQgRElUQSwgYW5kIGlzb2xhdGVkIGRlc3RpbmF0aW9uIGFyZSByZXF1aXJlZC5cblxuKipUZXN0OioqIFZlcmlmeSBjb252ZXJ0ZWQgRElUQSBvdXRwdXQgYmVjb21lcyBhdmFpbGFibGUgaW4gdGhlIGNvbmZpZ3VyZWQgRG9jTWFuYWdlciByZXBvc2l0b3J5LlxuXG4qKkV4cGVjdGVkIHJlc3VsdDoqKiBUaGUgY29udmVydGVkIG91dHB1dCBpcyBhdmFpbGFibGUgaW4gRG9jTWFuYWdlciBhbmQgbWF0Y2hlcyB0aGUgYXBwcm92ZWQgbWFuaWZlc3QuIn19"
+                    }
+                  ]
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "fe841090bc5e1c148376-16ac6a1b9ac2f0bc7dd6",
+          "file": "integration/migration-to-docmanager.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "security\\access-control.spec.ts",
+      "file": "security/access-control.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "SEC-001 authorized role boundaries follow the approved permission matrix",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Add the approved role-permission matrix and dedicated viewer/editor/admin states before running this check.",
+                  "location": {
+                    "file": "D:\\METR-Automation\\METR-Automation\\tests\\security\\access-control.spec.ts",
+                    "line": 6,
+                    "column": 10
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "chromium-authenticated",
+              "projectName": "chromium-authenticated",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 3,
+                  "status": "skipped",
+                  "duration": 3524,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Check for an approved permission matrix before role assertions",
+                      "duration": 2,
+                      "error": {
+                        "message": "Error: Test is skipped: Add the approved role-permission matrix and dedicated viewer/editor/admin states before running this check.",
+                        "stack": "Error: Test is skipped: Add the approved role-permission matrix and dedicated viewer/editor/admin states before running this check.\n    at D:\\METR-Automation\\METR-Automation\\tests\\security\\access-control.spec.ts:6:10\n    at D:\\METR-Automation\\METR-Automation\\tests\\security\\access-control.spec.ts:5:3",
+                        "location": {
+                          "file": "D:\\METR-Automation\\METR-Automation\\tests\\security\\access-control.spec.ts",
+                          "column": 10,
+                          "line": 6
+                        },
+                        "snippet": " \u001b[90m 4 |\u001b[39m test(\u001b[32m'SEC-001 authorized role boundaries follow the approved permission matrix'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 5 |\u001b[39m   \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Check for an approved permission matrix before role assertions'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 6 |\u001b[39m     test\u001b[33m.\u001b[39mskip(\n \u001b[90m   |\u001b[39m          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 7 |\u001b[39m       managerData\u001b[33m.\u001b[39maccessControl\u001b[33m.\u001b[39mroles\u001b[33m.\u001b[39mlength \u001b[33m===\u001b[39m \u001b[35m0\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 8 |\u001b[39m       \u001b[32m'Add the approved role-permission matrix and dedicated viewer/editor/admin states before running this check.'\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 9 |\u001b[39m     )\u001b[33m;\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:10:29.278Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Add the approved role-permission matrix and dedicated viewer/editor/admin states before running this check.",
+                      "location": {
+                        "file": "D:\\METR-Automation\\METR-Automation\\tests\\security\\access-control.spec.ts",
+                        "line": 6,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJBY2Nlc3MgY29udHJvbCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJTRUMtMDAxIn19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJjcml0aWNhbCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlNFQy0wMDEifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoic2VjdXJpdHkifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImF1dGhvcml6YXRpb24ifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImJsb2NrZWQifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIERlZGljYXRlZCByb2xlIGFjY291bnRzIGFuZCBhbiBhcHByb3ZlZCBwZXJtaXNzaW9uIG1hdHJpeCBhcmUgcmVxdWlyZWQuXG5cbioqVGVzdDoqKiBWYWxpZGF0ZSByb2xlIGJvdW5kYXJpZXMgYWdhaW5zdCB0aGUgYXBwcm92ZWQgcGVybWlzc2lvbiBtYXRyaXguXG5cbioqRXhwZWN0ZWQgcmVzdWx0OioqIEVhY2ggcm9sZSBjYW4gYWNjZXNzIG9ubHkgaXRzIGFwcHJvdmVkIHJlcG9zaXRvcmllcywgZmlsZXMsIGFuZCBhY3Rpb25zLiJ9fQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "c40b5024521d16d47650-4ca5b313b6fe834bf074",
+          "file": "security/access-control.spec.ts",
+          "line": 4,
+          "column": 1
+        },
+        {
+          "title": "SEC-002 active security checks",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Requires separate approval for the specific active security scenarios and test data.",
+                  "location": {
+                    "file": "D:\\METR-Automation\\METR-Automation\\tests\\security\\access-control.spec.ts",
+                    "line": 16,
+                    "column": 10
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "chromium-authenticated",
+              "projectName": "chromium-authenticated",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 2,
+                  "status": "skipped",
+                  "duration": 3062,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Confirm separate approval before active security checks",
+                      "duration": 1,
+                      "error": {
+                        "message": "Error: Test is skipped: Requires separate approval for the specific active security scenarios and test data.",
+                        "stack": "Error: Test is skipped: Requires separate approval for the specific active security scenarios and test data.\n    at D:\\METR-Automation\\METR-Automation\\tests\\security\\access-control.spec.ts:16:10\n    at D:\\METR-Automation\\METR-Automation\\tests\\security\\access-control.spec.ts:15:3",
+                        "location": {
+                          "file": "D:\\METR-Automation\\METR-Automation\\tests\\security\\access-control.spec.ts",
+                          "column": 10,
+                          "line": 16
+                        },
+                        "snippet": " \u001b[90m 14 |\u001b[39m test(\u001b[32m'SEC-002 active security checks'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 15 |\u001b[39m   \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Confirm separate approval before active security checks'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 16 |\u001b[39m     test\u001b[33m.\u001b[39mskip(\u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'Requires separate approval for the specific active security scenarios and test data.'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 17 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 18 |\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 19 |\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:10:30.361Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Requires separate approval for the specific active security scenarios and test data.",
+                      "location": {
+                        "file": "D:\\METR-Automation\\METR-Automation\\tests\\security\\access-control.spec.ts",
+                        "line": 16,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJBdXRob3JpemVkIHNlY3VyaXR5IGNoZWNrcyJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJTRUMtMDAyIn19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJjcml0aWNhbCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlNFQy0wMDIifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoic2VjdXJpdHkifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6ImJsb2NrZWQifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIFNlcGFyYXRlIGFwcHJvdmFsIGZvciBleGFjdCBjaGVja3MgYW5kIGRlZGljYXRlZCBkdW1teSBkYXRhIGlzIHJlcXVpcmVkLlxuXG4qKlRlc3Q6KiogUnVuIHNwZWNpZmljYWxseSBhcHByb3ZlZCBhY3RpdmUgc2VjdXJpdHkgY2hlY2tzLlxuXG4qKkV4cGVjdGVkIHJlc3VsdDoqKiBBcHByb3ZlZCBjb250cm9scyBiZWhhdmUgYXMgc3BlY2lmaWVkOyBubyBhY3RpdmUgc2NhbiBpcyBydW4gd2l0aG91dCBhdXRob3JpemF0aW9uLiJ9fQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "c40b5024521d16d47650-71540668c3ff3ff92d95",
+          "file": "security/access-control.spec.ts",
+          "line": 14,
+          "column": 1
+        },
+        {
+          "title": "AUTH-002 signs out an authenticated QA session @logout",
+          "ok": true,
+          "tags": [
+            "logout"
+          ],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-logout",
+              "projectName": "chromium-logout",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2263,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Open the account menu",
+                      "duration": 304
+                    },
+                    {
+                      "title": "Sign out and verify the login route",
+                      "duration": 156
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:10:36.426Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01hbmFnZXIifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJBdXRoZW50aWNhdGlvbiBhbmQgc2Vzc2lvbiJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJBVVRILTAwMiJ9fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJub3JtYWwifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IkFVVEgtMDAyIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoiZnVuY3Rpb25hbCJ9LHsibmFtZSI6InRhZyIsInZhbHVlIjoic2VjdXJpdHkifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6InNlc3Npb24ifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFuIGF1dGhlbnRpY2F0ZWQgUUEgc2Vzc2lvbiBpcyBhdmFpbGFibGUuXG5cbioqVGVzdDoqKiBTaWduIG91dCBvZiB0aGUgYXV0aGVudGljYXRlZCBRQSBzZXNzaW9uLlxuXG4qKkV4cGVjdGVkIHJlc3VsdDoqKiBUaGUgYXBwbGljYXRpb24gcmV0dXJucyB0byB0aGUgbG9naW4gcm91dGUuIn19"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "c40b5024521d16d47650-3f21dbedadba91275456",
+          "file": "security/access-control.spec.ts",
+          "line": 20,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "security\\file-security.spec.ts",
+      "file": "security/file-security.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "SEC-003 validates rejected and boundary DOCX payloads safely",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [
+                {
+                  "type": "skip",
+                  "description": "Requires approved dummy files under test-data/docx/invalid and test-data/docx/boundary plus confirmed safe submission behavior.",
+                  "location": {
+                    "file": "D:\\METR-Automation\\METR-Automation\\tests\\security\\file-security.spec.ts",
+                    "line": 5,
+                    "column": 10
+                  }
+                }
+              ],
+              "expectedStatus": "skipped",
+              "projectId": "chromium-authenticated",
+              "projectName": "chromium-authenticated",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "skipped",
+                  "duration": 2596,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "steps": [
+                    {
+                      "title": "Check prerequisites for safe file-validation coverage",
+                      "duration": 3,
+                      "error": {
+                        "message": "Error: Test is skipped: Requires approved dummy files under test-data/docx/invalid and test-data/docx/boundary plus confirmed safe submission behavior.",
+                        "stack": "Error: Test is skipped: Requires approved dummy files under test-data/docx/invalid and test-data/docx/boundary plus confirmed safe submission behavior.\n    at D:\\METR-Automation\\METR-Automation\\tests\\security\\file-security.spec.ts:5:10\n    at D:\\METR-Automation\\METR-Automation\\tests\\security\\file-security.spec.ts:4:3",
+                        "location": {
+                          "file": "D:\\METR-Automation\\METR-Automation\\tests\\security\\file-security.spec.ts",
+                          "column": 10,
+                          "line": 5
+                        },
+                        "snippet": " \u001b[90m 3 |\u001b[39m test(\u001b[32m'SEC-003 validates rejected and boundary DOCX payloads safely'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 4 |\u001b[39m   \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Check prerequisites for safe file-validation coverage'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 5 |\u001b[39m     test\u001b[33m.\u001b[39mskip(\n \u001b[90m   |\u001b[39m          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 6 |\u001b[39m       \u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 7 |\u001b[39m       \u001b[32m'Requires approved dummy files under test-data/docx/invalid and test-data/docx/boundary plus confirmed safe submission behavior.'\u001b[39m\u001b[33m,\u001b[39m\n \u001b[90m 8 |\u001b[39m     )\u001b[33m;\u001b[39m"
+                      }
+                    }
+                  ],
+                  "startTime": "2026-12-14T10:10:32.114Z",
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "description": "Requires approved dummy files under test-data/docx/invalid and test-data/docx/boundary plus confirmed safe submission behavior.",
+                      "location": {
+                        "file": "D:\\METR-Automation\\METR-Automation\\tests\\security\\file-security.spec.ts",
+                        "line": 5,
+                        "column": 10
+                      }
+                    }
+                  ],
+                  "attachments": [
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImVwaWMiLCJ2YWx1ZSI6Ik1FVC1SIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6ImZlYXR1cmUiLCJ2YWx1ZSI6IkRvY01pZ3JhdGlvbiJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InN0b3J5IiwidmFsdWUiOiJGaWxlIHNlY3VyaXR5In1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7InRlc3RDYXNlSWQiOiJTRUMtMDAzIn19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InNldmVyaXR5IiwidmFsdWUiOiJjcml0aWNhbCJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6Im93bmVyIiwidmFsdWUiOiJNRVQtUiBRQSBBdXRvbWF0aW9uIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InByaW9yaXR5IiwidmFsdWUiOiJQMSJ9XX19"
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRlc3RDYXNlSWQiLCJ2YWx1ZSI6IlNFQy0wMDMifV19fQ=="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImxhYmVscyI6W3sibmFtZSI6InRhZyIsInZhbHVlIjoic2VjdXJpdHkifSx7Im5hbWUiOiJ0YWciLCJ2YWx1ZSI6Im5lZ2F0aXZlIn0seyJuYW1lIjoidGFnIiwidmFsdWUiOiJibG9ja2VkIn1dfX0="
+                    },
+                    {
+                      "name": "Allure Metadata (metadata)",
+                      "contentType": "application/vnd.allure.message+json",
+                      "body": "eyJ0eXBlIjoibWV0YWRhdGEiLCJkYXRhIjp7ImRlc2NyaXB0aW9uIjoiKipQcmVjb25kaXRpb25zOioqIEFwcHJvdmVkIGludmFsaWQvYm91bmRhcnkgZHVtbXkgZmlsZXMgYW5kIHNhZmUgc3VibWlzc2lvbiBiZWhhdmlvciBhcmUgcmVxdWlyZWQuXG5cbioqVGVzdDoqKiBWYWxpZGF0ZSByZWplY3RlZCBhbmQgYm91bmRhcnkgRE9DWCBwYXlsb2FkcyBzYWZlbHkuXG5cbioqRXhwZWN0ZWQgcmVzdWx0OioqIFVuc3VwcG9ydGVkIG9yIG1hbGZvcm1lZCBmaWxlcyBhcmUgcmVqZWN0ZWQgd2l0aCBzYWZlLCB2ZXJpZmllZCBiZWhhdmlvci4ifX0="
+                    }
+                  ]
+                }
+              ],
+              "status": "skipped"
+            }
+          ],
+          "id": "34b07214ae3a0195c040-0de644a3e839013c8b5f",
+          "file": "security/file-security.spec.ts",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T10:09:39.956Z",
+    "duration": 59860.301,
+    "expected": 21,
+    "skipped": 4,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

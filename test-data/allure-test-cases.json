@@ -1,0 +1,253 @@
+{
+  "SMK-001": {
+    "module": "DocManager",
+    "story": "Authentication",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["smoke", "functional"],
+    "description": "Open the protected DocManager entry while signed out and verify that the application presents its login page.",
+    "preconditions": "The MET-R development URL is configured.",
+    "expected": "The login route and its observed sign-in controls are visible."
+  },
+  "AUTH-001": {
+    "module": "DocManager",
+    "story": "Authentication setup",
+    "severity": "critical",
+    "priority": "P0",
+    "tags": ["authentication", "setup"],
+    "description": "Authenticate the configured dedicated QA account and save local Playwright storage state.",
+    "preconditions": "A valid local session exists or AUTH_AUTO_LOGIN=true and dedicated QA SSO credentials are configured.",
+    "expected": "The authenticated application is reached and storage state is saved locally."
+  },
+  "AUTH-002": {
+    "module": "DocManager",
+    "story": "Authentication and session",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["functional", "security", "session"],
+    "description": "Sign out of the authenticated QA session.",
+    "preconditions": "An authenticated QA session is available.",
+    "expected": "The application returns to the login route."
+  },
+  "AUTH-003": {
+    "module": "DocManager",
+    "story": "Login input validation",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["negative", "input-validation", "security"],
+    "description": "Submit the login form without an email value.",
+    "preconditions": "The login page is available.",
+    "expected": "The required email control blocks submission."
+  },
+  "AUTH-004": {
+    "module": "DocManager",
+    "story": "Login input validation",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["negative", "input-validation", "security"],
+    "description": "Reject an email value without an at sign.",
+    "preconditions": "The login page is available.",
+    "expected": "Browser email validation marks the value invalid and the route remains on login."
+  },
+  "AUTH-005": {
+    "module": "DocManager",
+    "story": "Login input validation",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["negative", "input-validation", "security"],
+    "description": "Reject an email value without a domain.",
+    "preconditions": "The login page is available.",
+    "expected": "Browser email validation marks the value invalid and the route remains on login."
+  },
+  "DMG-001": {
+    "module": "DocMigration",
+    "story": "DOCX to DITA",
+    "severity": "normal",
+    "priority": "P0",
+    "tags": ["smoke", "functional"],
+    "description": "Open the observed DOCX to DITA migration page.",
+    "preconditions": "An authenticated QA session is available.",
+    "expected": "The DocMigration heading and observed DocX-DITA option are visible."
+  },
+  "DMG-002": {
+    "module": "DocMigration",
+    "story": "DOCX to DITA",
+    "severity": "normal",
+    "priority": "P0",
+    "tags": ["functional", "conversion"],
+    "description": "Verify the observed DocX-DITA conversion option label.",
+    "preconditions": "An authenticated QA session is available.",
+    "expected": "The converter option matches the label observed in the application."
+  },
+  "DMG-014": {
+    "module": "DocMigration",
+    "story": "DOCX upload validation",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["functional", "boundary", "file-validation"],
+    "description": "Verify the observed DOCX-only single-file upload constraints and displayed size limit.",
+    "preconditions": "An authenticated QA session is available.",
+    "expected": "The file input advertises DOCX MIME/extension, disallows multiple selection, and the UI displays the observed 2 GB limit. This does not validate server-side enforcement."
+  },
+  "TREE-001": {
+    "module": "DocManager",
+    "story": "Tree",
+    "severity": "normal",
+    "priority": "P0",
+    "tags": ["functional", "data-validation"],
+    "description": "Select the configured DITA map and verify its observed detail controls.",
+    "preconditions": "An authenticated session and configured test repository/branch are available.",
+    "expected": "The selected map heading, download control and editor chooser control are visible."
+  },
+  "TREE-002": {
+    "module": "DocManager",
+    "story": "Tree",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["functional", "edge-case"],
+    "description": "Open and cancel the observed editor chooser without editing the map.",
+    "preconditions": "An authenticated session and configured map are available.",
+    "expected": "The editor chooser appears and closes on Cancel without changing the file."
+  },
+  "TREE-003": {
+    "module": "DocManager",
+    "story": "Tree",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["functional", "data-validation"],
+    "description": "Download the selected DITA map and verify its suggested filename.",
+    "preconditions": "An authenticated session and configured map are available.",
+    "expected": "A download is emitted with the configured map filename."
+  },
+  "TREE-004": {
+    "module": "DocManager",
+    "story": "Tree",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["functional", "edge-case"],
+    "description": "Expand and collapse the configured repository folder.",
+    "preconditions": "An authenticated session and configured repository/branch are available.",
+    "expected": "The configured file is visible when expanded and absent from the tree when collapsed."
+  },
+  "TREE-011": {
+    "module": "DocManager",
+    "story": "Tree API",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["api", "security", "authentication"],
+    "description": "Request the authenticated session from the observed API.",
+    "preconditions": "An authenticated session and API_BASE_URL are configured.",
+    "expected": "The session endpoint returns HTTP 200."
+  },
+  "TREE-012": {
+    "module": "DocManager",
+    "story": "Tree API",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["api", "data-validation"],
+    "description": "Request the repository list from the observed API.",
+    "preconditions": "An authenticated session and API_BASE_URL are configured.",
+    "expected": "The repository list endpoint returns HTTP 200."
+  },
+  "TOP-001": {
+    "module": "DocManager",
+    "story": "Topics",
+    "severity": "normal",
+    "priority": "P0",
+    "tags": ["smoke", "functional"],
+    "description": "Open the Topics view and verify its observed search control.",
+    "preconditions": "An authenticated session and configured repository/branch are available.",
+    "expected": "The Topics view and topic/map search control are visible."
+  },
+  "ISS-001": {
+    "module": "DocManager",
+    "story": "Issues",
+    "severity": "normal",
+    "priority": "P0",
+    "tags": ["smoke", "functional", "data-validation"],
+    "description": "Open the Issues view for the configured repository and branch.",
+    "preconditions": "An authenticated session and configured repository/branch are available.",
+    "expected": "The Issues view heading is visible."
+  },
+  "QLT-001": {
+    "module": "DocManager",
+    "story": "Quality",
+    "severity": "normal",
+    "priority": "P0",
+    "tags": ["smoke", "functional", "data-validation"],
+    "description": "Open the Quality findings view for the configured repository and branch.",
+    "preconditions": "An authenticated session and configured repository/branch are available.",
+    "expected": "The Quality findings view is visible."
+  },
+  "DUP-001": {
+    "module": "DocManager",
+    "story": "Duplicates",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["smoke", "functional", "data-validation"],
+    "description": "Open the observed duplicate image groups section.",
+    "preconditions": "An authenticated session and configured repository/branch are available.",
+    "expected": "The Duplicate Images section is visible."
+  },
+  "DUP-002": {
+    "module": "DocManager",
+    "story": "Duplicates",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["functional", "data-validation"],
+    "description": "Open the observed duplicate topic groups section.",
+    "preconditions": "An authenticated session and configured repository/branch are available.",
+    "expected": "The Duplicate Topics section is visible."
+  },
+  "REU-001": {
+    "module": "DocManager",
+    "story": "Reuse",
+    "severity": "normal",
+    "priority": "P1",
+    "tags": ["smoke", "functional", "data-validation"],
+    "description": "Open the Reuse view and verify the reusable-block summary.",
+    "preconditions": "An authenticated session and configured repository/branch are available.",
+    "expected": "The observed Reuse heading is visible."
+  },
+  "INT-001": {
+    "module": "Integration",
+    "story": "Migration to DocManager",
+    "severity": "critical",
+    "priority": "P0",
+    "tags": ["integration", "data-validation"],
+    "description": "Verify converted DITA output becomes available in the configured DocManager repository.",
+    "preconditions": "An approved DOCX fixture, observed conversion workflow, expected DITA, and isolated destination are required.",
+    "expected": "The converted output is available in DocManager and matches the approved manifest."
+  },
+  "SEC-001": {
+    "module": "DocManager",
+    "story": "Access control",
+    "severity": "critical",
+    "priority": "P0",
+    "tags": ["security", "authorization", "blocked"],
+    "description": "Validate role boundaries against the approved permission matrix.",
+    "preconditions": "Dedicated role accounts and an approved permission matrix are required.",
+    "expected": "Each role can access only its approved repositories, files, and actions."
+  },
+  "SEC-002": {
+    "module": "DocManager",
+    "story": "Authorized security checks",
+    "severity": "critical",
+    "priority": "P1",
+    "tags": ["security", "blocked"],
+    "description": "Run specifically approved active security checks.",
+    "preconditions": "Separate approval for exact checks and dedicated dummy data is required.",
+    "expected": "Approved controls behave as specified; no active scan is run without authorization."
+  },
+  "SEC-003": {
+    "module": "DocMigration",
+    "story": "File security",
+    "severity": "critical",
+    "priority": "P1",
+    "tags": ["security", "negative", "blocked"],
+    "description": "Validate rejected and boundary DOCX payloads safely.",
+    "preconditions": "Approved invalid/boundary dummy files and safe submission behavior are required.",
+    "expected": "Unsupported or malformed files are rejected with safe, verified behavior."
+  }
+}
+

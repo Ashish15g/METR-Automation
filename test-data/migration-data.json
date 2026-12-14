@@ -1,0 +1,6 @@
+{
+  "accept": ".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "maxSizeLabel": "2GB",
+  "supportsMultiple": false,
+  "conversionOption": "DocX-DITA"
+}

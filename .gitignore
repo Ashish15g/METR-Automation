@@ -1,0 +1,24 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+.playwright-browsers/
+.playwright-mcp/
+/reports/playwright-report/
+/playwright-results/
+/allure-results/
+/allure-report/
+/allure-history/
+/reports/allure-report/
+/reports/allure-history/
+/reports/archives/allure/
+/reports/playwright-results/
+/reports/execution-summary.json
+/reports/execution-summary.md
+/reports/execution-summaries/
+/reports/.allure-current-profile.json
+.env
